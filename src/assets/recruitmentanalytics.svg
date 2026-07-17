@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Recruitment Analytics</title>
+  <desc id="desc">Decorative recruitment analytics dashboard illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#115e59"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <rect x="100" y="90" width="1000" height="520" rx="24" fill="#ffffff" opacity="0.96"/>
+  <rect x="150" y="145" width="350" height="28" rx="8" fill="#ccfbf1"/>
+  <rect x="150" y="195" width="220" height="14" rx="7" fill="#99f6e4"/>
+  <rect x="150" y="230" width="520" height="14" rx="7" fill="#d1fae5"/>
+  <rect x="150" y="275" width="280" height="220" rx="16" fill="#f0fdfa"/>
+  <rect x="450" y="275" width="280" height="220" rx="16" fill="#f0fdfa"/>
+  <rect x="750" y="275" width="280" height="220" rx="16" fill="#f0fdfa"/>
+  <rect x="200" y="420" width="40" height="55" rx="6" fill="#14b8a6"/>
+  <rect x="250" y="390" width="40" height="85" rx="6" fill="#0d9488"/>
+  <rect x="300" y="350" width="40" height="125" rx="6" fill="#0f766e"/>
+  <circle cx="590" cy="385" r="82" fill="#ccfbf1"/>
+  <path d="M590 303a82 82 0 0 1 80 64h-80z" fill="#14b8a6"/>
+  <path d="M670 367a82 82 0 0 1-48 91l-32-73z" fill="#0f766e"/>
+  <path d="M622 458a82 82 0 0 1-109-40l77-33z" fill="#2dd4bf"/>
+  <rect x="800" y="330" width="180" height="18" rx="9" fill="#14b8a6"/>
+  <rect x="800" y="365" width="150" height="18" rx="9" fill="#5eead4"/>
+  <rect x="800" y="400" width="120" height="18" rx="9" fill="#99f6e4"/>
+  <text x="150" y="560" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#0f766e" font-weight="700">
+    Recruitment Analytics
+  </text>
+</svg>
