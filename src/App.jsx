@@ -72,7 +72,7 @@ const ExecutiveCxo = lazy(() => import("./pages/for_talent/executive/page.jsx"))
 const Job_Scam = lazy(() => import("./pages/for_talent/career_advice/job_scam.jsx"));
 const Interview_Tips_ = lazy(() => import("./pages/for_talent/career_advice/Interview_Tips.jsx"));
 const Job_Profiles_ = lazy(() => import("./pages/for_talent/career_advice/Job_Profiles.jsx"));
-const Career_Tips_Amor = lazy(() => import("./pages/for_talent/career_advice/Career_tips.jsx"));
+const Career_Tips_Amor = lazy(() => import("./pages/for_talent/career_advice/Career_Tips.jsx"));
 const Career_Advice_ = lazy(() => import("./pages/for_talent/career_advice/Career_Advice.jsx"));
 const Job_Search_Advice_ = lazy(() => import("./pages/for_talent/career_advice/Job_Search_Advice.jsx"));
 const Job_Seeker_Toolkit_ = lazy(() => import("./pages/for_talent/career_advice/Job_Seeker_Toolkit.jsx"));
@@ -122,16 +122,16 @@ function App() {
       <Navbar />
 
       <Suspense fallback={<div className="flex justify-center items-center h-screen">Loading...</div>}>
-  <Routes>
+        <Routes>
           <Route path="/" element={<Home />} />
           {/* <Route path="/jobs" element={<Jobs />} /> */}
-  
+
           <Route path="/find_a_job" element={<CurrentOpenings />} />
           <Route path="/submit-a-resume" element={<SubmitResumePage />} />
-          <Route path="/jobs" element={<PermanentRoles/>}/>
+          <Route path="/jobs" element={<PermanentRoles />} />
           <Route path="/jobs/cxo" element={<CxoRoles />} />
           <Route path="jobs/permanent" element={<PermanentRoles />} />
-  
+
           <Route
             path="/jobs/operational/engineering"
             element={<EngineeringPage />}
@@ -144,7 +144,7 @@ function App() {
             path="/jobs/operational/supply_chain"
             element={<Supply_Chain />}
           />
-  
+
           <Route path="/jobs/operational/banking-sales" element={<Banking />} />
           <Route path="/jobs/operational/education" element={<Education />} />
           <Route
@@ -165,7 +165,7 @@ function App() {
             path="/jobs/operational/sales-marketing"
             element={<Sales_and_marketing />}
           />
-  
+
           <Route
             path="/jobs/ongoing_hiring_drive/banking_finance_sales_job"
             element={<Banking_finance_sales_job />}
@@ -174,7 +174,7 @@ function App() {
             path="/jobs/ongoing_hiring_drive/financial_product_sales_job"
             element={<Finance_product_sales_job />}
           />
-  
+
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route
@@ -219,148 +219,148 @@ function App() {
           <Route path="/job-details/:id" element={<JobDetails />} />
           <Route path="/faqs" element={<FaqPage />} />
           {/*  */}
-  
+
           <Route path="/offices/:country/:city" element={<OfficeLocation />} />
-  
+
           <Route path="/about/edi" element={<Edi />} />
           <Route path="/about/our-sponsorships" element={<OurSponsership />} />
           <Route path="/about/sustainability" element={<Sustainability />} />
-  
+
           <Route path="/resources/edi-reports" element={<EdiReports />} />
-  
+
           <Route path="/jobs/contract" element={<ContractRoles />} />
-  
+
           <Route
             path="/resources/employer-brand-research"
             element={<EmployerBrandResearch />}
           />
-  
+
           <Route path="/resources/salary-trends" element={<SalaryTrends />} />
-  
+
           <Route path="/resources/startup-hiring" element={<StartupHiring />} />
-  
+
           <Route path="/resources/talent-insights" element={<TalentInsights />} />
-  
+
           <Route path="/resources/talent-pulse" element={<TalentPulse />} />
           <Route path="/resources/work-monitor" element={<WorkMonitor />} />
           <Route path="/resources/workforce_insights" element={<WorkforceInsights />} />
-  
+
           <Route path="/resources/testimonial" element={<Testimonial />} />
           <Route path="/resources/audio-library" element={<AudioLibrary />} />
           <Route path="/resources/blogs" element={<BlogsPage />} />
           <Route path="/resources/blogs/:slug" element={<BlogPostPage />} />
-  
+
           <Route
             path="/resources/blogs/employer-branding"
             element={<EmployerBranding />}
           />
-  
+
           <Route path="/resources/blogs/hr-trends" element={<HrTrends />} />
           <Route
             path="/resources/blogs/workforce-management"
             element={<WorkforceManagement />}
           />
-  
+
           <Route
-    path="/resources/press_rooms/industry-insights"
-    element={<IndustryInsights />}
-  />
-  
-        <Route path="/for_talent/operational/engineering" element={<Engineering/>} />
-        <Route path="/for_talent/operational/manufacturing" element={<Manufacturing_talent/>} />
-        <Route path="/for_talent/operational/supply_chain" element={<SupplyChain_Talent/>} />
-  
-        <Route path="/for_talent/banking" element={<BankingFinanceSales/>} />
-        <Route path="/for_talent/finance" element={<FinanceAccounting/>} />
-        <Route path="/for_talent/hr" element={<HrSupport/>}/>
-        <Route path="/for_talent/ites" element={<ItesGcc/>}/>
-        <Route path="/for_talent/legal" element={<LegalCompliance/>} />
-  
-        <Route path="/for_talent/pharma" element={<Pharma/>} />
-        <Route path="/for_talent/sales" element={<SalesMarketing/>} />
-        <Route path="/for_talent/retail" element={<Retail_App/>} />
-        <Route path="/for_talent/executive" element={<ExecutiveCxo/>} />
-  
-        <Route path="/career_advice" element={<Career_Advice_/>} />
-        <Route path="/career_advice/scams" element={<Job_Scam/>} />
-        <Route path="/career_advice/tests" element={<Job_Profiles_/>} />
-        <Route path="/career_advice/career-tips" element={<Career_Tips_Amor/>} />
-        <Route path="/career_advice/career_tips" element={<Career_Tips_Amor/>} />
-        <Route path="/career_advice/interview" element={<Interview_Tips_/>}/>
-        <Route path="/career_advice/profiles" element={<Job_Profiles_/>}  />
-        <Route path="/career_advice/job-search" element={<Job_Search_Advice_/>}/>
-        <Route path="/career_advice/toolkit" element={<Job_Seeker_Toolkit_/>} />
-        <Route path="/career_advice/resume" element={<Resume_Tips/>} />
-  
-  
-        <Route path="/for_employer" element={<EmployersPage />} />
-        <Route path="/for_employer/submit_vacancy" element={<Callback/>} />
-        <Route path="/for_employer/callback" element={<Callback/>} />
-  
-        <Route path="for_employer/operational/engineering" element={<Engineering/>}  />
-        <Route path="for_employer/operational/manfacturing"  element={<Manufacturing_talent/>} />
-        <Route path="for_employer/operational/supply_chain"  element={<SupplyChain_Talent/>}/>
-  
-        <Route path="for_employer/banking" element={<BankingFinanceSales/>}/>
-        <Route path="for_employer/finance" element={<FinanceAccounting/>}/>
-        <Route path="for_employer/hr" element={<HrSupport/>}/>
-        <Route path="for_employer/ites" element={<ItesGcc/>}/>
-        <Route path="for_employer/legal" element={<LegalCompliance/>}/>
-        <Route path="for_employer/pharma" element={<Pharma/>}/>
-        <Route path="for_employer/sales" element={<SalesMarketing/>}/>
-        <Route path="for_employer/retail" element={<Retail_App/>}/>
-        <Route path="for_employer/executive" element={<ExecutiveCxo/>}/>
-  
-        <Route path="/for_employer/enterprise" element={<Enterprise/>}/>
-        <Route path="/for_employer/our-solutions" element={<OurSolutions/>}/>
-  
-  
-        <Route path="/services/executive-search" element={<Executive_Search/>} />
-        <Route path="/services/hire-to-retire" element={<HireToRetire/>}/>
-        <Route path="/services/managed-services" element={<Managed_Services/>} />
-        <Route path="/services/payroll" element={<Payroll/>} />
-        <Route path="/services/perm-recruitment" element={<PermanentRecruitement/>}  />  
-        <Route path="/services/talent_export" element={<Talent_Export/>} />
-        <Route path="/services/talent-acquisition" element={<TalentAcquisition/>} />
-        <Route path="/services/temp_recruit" element={<TempRecruitment/>}/> 
-        <Route path="/services/workspace-advisory" element={<WorkforceAdvisory/>} />    
-        
-  
-        <Route path="/saved_jobs" element={<SavedJobs/>} />
-        <Route path="/for_talent/operational" element={<Operational/>} />
-        <Route path="/for_talent/professional" element={<Professional/>} />
-        <Route path="/spineor-digital" element={<Digital/>} />
-        <Route path="/for_talent/digital" element={<Digital/>} />
-  
-        <Route path="/for_employer/operational" element={<Operational/>} />
-        <Route path="/for_employer/professional" element={<Professional/>} />
-        <Route path="/for_employer/digital" element={<Digital/>} />
-        <Route path="/for_employer/our_services" element={<OurSolutions/>}/>
-        <Route path="/our-services/artificial-intelligence" element={<ArtificialIntelligence />} />
-        <Route path="/our-services/mobile-app-development" element={<MobileAppDevelopment />} />
-        <Route path="/our-services/software-development" element={<SoftwareDevelopment />} />
-        <Route path="/our-services/digital-transformation" element={<DigitalTransformation />} />
-        <Route path="/our-services/data-science" element={<DataScience />} />
-        <Route path="/our-services/data-analytics" element={<DataAnalytics />} />
-        <Route path="/our-services/cloud-services" element={<CloudServices />} />
-        <Route path="/our-services/cloud-managed-services" element={<CloudManagedServices />} />
-        <Route path="/our-services/it-consulting" element={<ITConsulting />} />
-        <Route path="/our-services/devops" element={<Devops />} />
-        <Route path="/our-services/iot-app-development" element={<IotAppDevelopment />} />
-        <Route path="/our-services/blockchain-services" element={<BlockchainServices />} />
-        <Route
-          path="/our-services/ideation-design-strategy"
-          element={<IdeationDesignStrategy />}
-        />
-        <Route
-          path="/our-services/data-science-analytics"
-          element={<Navigate to="/our-services/data-science" replace />}
-        />
-        <Route path="/our-services/:slug" element={<ServicePage />} />
-        <Route path="/about/our_history" element={<AboutPage/>}/>
-  
-       
-    
+            path="/resources/press_rooms/industry-insights"
+            element={<IndustryInsights />}
+          />
+
+          <Route path="/for_talent/operational/engineering" element={<Engineering />} />
+          <Route path="/for_talent/operational/manufacturing" element={<Manufacturing_talent />} />
+          <Route path="/for_talent/operational/supply_chain" element={<SupplyChain_Talent />} />
+
+          <Route path="/for_talent/banking" element={<BankingFinanceSales />} />
+          <Route path="/for_talent/finance" element={<FinanceAccounting />} />
+          <Route path="/for_talent/hr" element={<HrSupport />} />
+          <Route path="/for_talent/ites" element={<ItesGcc />} />
+          <Route path="/for_talent/legal" element={<LegalCompliance />} />
+
+          <Route path="/for_talent/pharma" element={<Pharma />} />
+          <Route path="/for_talent/sales" element={<SalesMarketing />} />
+          <Route path="/for_talent/retail" element={<Retail_App />} />
+          <Route path="/for_talent/executive" element={<ExecutiveCxo />} />
+
+          <Route path="/career_advice" element={<Career_Advice_ />} />
+          <Route path="/career_advice/scams" element={<Job_Scam />} />
+          <Route path="/career_advice/tests" element={<Job_Profiles_ />} />
+          <Route path="/career_advice/career-tips" element={<Career_Tips_Amor />} />
+          <Route path="/career_advice/career_tips" element={<Career_Tips_Amor />} />
+          <Route path="/career_advice/interview" element={<Interview_Tips_ />} />
+          <Route path="/career_advice/profiles" element={<Job_Profiles_ />} />
+          <Route path="/career_advice/job-search" element={<Job_Search_Advice_ />} />
+          <Route path="/career_advice/toolkit" element={<Job_Seeker_Toolkit_ />} />
+          <Route path="/career_advice/resume" element={<Resume_Tips />} />
+
+
+          <Route path="/for_employer" element={<EmployersPage />} />
+          <Route path="/for_employer/submit_vacancy" element={<Callback />} />
+          <Route path="/for_employer/callback" element={<Callback />} />
+
+          <Route path="for_employer/operational/engineering" element={<Engineering />} />
+          <Route path="for_employer/operational/manfacturing" element={<Manufacturing_talent />} />
+          <Route path="for_employer/operational/supply_chain" element={<SupplyChain_Talent />} />
+
+          <Route path="for_employer/banking" element={<BankingFinanceSales />} />
+          <Route path="for_employer/finance" element={<FinanceAccounting />} />
+          <Route path="for_employer/hr" element={<HrSupport />} />
+          <Route path="for_employer/ites" element={<ItesGcc />} />
+          <Route path="for_employer/legal" element={<LegalCompliance />} />
+          <Route path="for_employer/pharma" element={<Pharma />} />
+          <Route path="for_employer/sales" element={<SalesMarketing />} />
+          <Route path="for_employer/retail" element={<Retail_App />} />
+          <Route path="for_employer/executive" element={<ExecutiveCxo />} />
+
+          <Route path="/for_employer/enterprise" element={<Enterprise />} />
+          <Route path="/for_employer/our-solutions" element={<OurSolutions />} />
+
+
+          <Route path="/services/executive-search" element={<Executive_Search />} />
+          <Route path="/services/hire-to-retire" element={<HireToRetire />} />
+          <Route path="/services/managed-services" element={<Managed_Services />} />
+          <Route path="/services/payroll" element={<Payroll />} />
+          <Route path="/services/perm-recruitment" element={<PermanentRecruitement />} />
+          <Route path="/services/talent_export" element={<Talent_Export />} />
+          <Route path="/services/talent-acquisition" element={<TalentAcquisition />} />
+          <Route path="/services/temp_recruit" element={<TempRecruitment />} />
+          <Route path="/services/workspace-advisory" element={<WorkforceAdvisory />} />
+
+
+          <Route path="/saved_jobs" element={<SavedJobs />} />
+          <Route path="/for_talent/operational" element={<Operational />} />
+          <Route path="/for_talent/professional" element={<Professional />} />
+          <Route path="/spineor-digital" element={<Digital />} />
+          <Route path="/for_talent/digital" element={<Digital />} />
+
+          <Route path="/for_employer/operational" element={<Operational />} />
+          <Route path="/for_employer/professional" element={<Professional />} />
+          <Route path="/for_employer/digital" element={<Digital />} />
+          <Route path="/for_employer/our_services" element={<OurSolutions />} />
+          <Route path="/our-services/artificial-intelligence" element={<ArtificialIntelligence />} />
+          <Route path="/our-services/mobile-app-development" element={<MobileAppDevelopment />} />
+          <Route path="/our-services/software-development" element={<SoftwareDevelopment />} />
+          <Route path="/our-services/digital-transformation" element={<DigitalTransformation />} />
+          <Route path="/our-services/data-science" element={<DataScience />} />
+          <Route path="/our-services/data-analytics" element={<DataAnalytics />} />
+          <Route path="/our-services/cloud-services" element={<CloudServices />} />
+          <Route path="/our-services/cloud-managed-services" element={<CloudManagedServices />} />
+          <Route path="/our-services/it-consulting" element={<ITConsulting />} />
+          <Route path="/our-services/devops" element={<Devops />} />
+          <Route path="/our-services/iot-app-development" element={<IotAppDevelopment />} />
+          <Route path="/our-services/blockchain-services" element={<BlockchainServices />} />
+          <Route
+            path="/our-services/ideation-design-strategy"
+            element={<IdeationDesignStrategy />}
+          />
+          <Route
+            path="/our-services/data-science-analytics"
+            element={<Navigate to="/our-services/data-science" replace />}
+          />
+          <Route path="/our-services/:slug" element={<ServicePage />} />
+          <Route path="/about/our_history" element={<AboutPage />} />
+
+
+
           {/* Optional: 404 */}
           <Route path="*" element={<h1 className="p-6">Page Not Found</h1>} />
         </Routes>
