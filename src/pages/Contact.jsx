@@ -170,11 +170,10 @@ const Contact = () => {
 
               {status.state !== "idle" && (
                 <div
-                  className={`mt-4 rounded-xl px-4 py-3 text-sm ${
-                    status.state === "success"
-                      ? "bg-green-50 text-green-800 border border-green-100"
-                      : "bg-red-50 text-red-800 border border-red-100"
-                  }`}
+                  className={`mt-4 rounded-xl px-4 py-3 text-sm ${status.state === "success"
+                    ? "bg-green-50 text-green-800 border border-green-100"
+                    : "bg-red-50 text-red-800 border border-red-100"
+                    }`}
                 >
                   {status.message}
                 </div>
@@ -274,7 +273,7 @@ const Contact = () => {
           </div>
         </div>
       </section>
-
+      {/* 
       <section className="bg-gray-50 py-10 md:py-16">
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex items-end justify-between gap-6 flex-wrap">
@@ -285,9 +284,9 @@ const Contact = () => {
             <Link to="/offices" className="text-sm text-[#184a88] hover:underline">
               View all locations
             </Link>
-          </div>
+    </div> */}
 
-          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {/* <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {officeCards.map((office) => (
               <Link
                 key={office.id}
@@ -305,10 +304,10 @@ const Contact = () => {
                 ) : null}
               </Link>
             ))}
-          </div>
-        </div>
-      </section>
-    </div>
+          </div> */}
+      //   </div>
+    // </section>
+    // </div >
   );
 };
 
