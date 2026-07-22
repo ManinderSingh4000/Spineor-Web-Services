@@ -25,6 +25,9 @@ import {
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL ?? "";
 
+console.log(import.meta.env.VITE_API_BASE_URL);
+
+
 function formatApiError(err) {
   const d = err?.response?.data?.detail;
   if (typeof d === "string") return d;
